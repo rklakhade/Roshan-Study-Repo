@@ -303,3 +303,8 @@ Day 7	Production scenarios and mock interview
 My recommendation: Do not try to memorize all 250 questions. 
 Prepare the top 50 deeply, practice coding daily, and explain your answers as if speaking to a senior interviewer.
 We can also conduct a Core Java mock interview for a 10-year experienced candidate: I'll ask one question at a time, evaluate your answer, explain missing points, and move to the next question. This will help you practice both technical knowledge and interview communication.
+
+
+
+
+

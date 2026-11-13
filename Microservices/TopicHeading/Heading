@@ -1,0 +1,45 @@
+1. OOP Concepts
+OOP stands for Object-Oriented Programming. Java uses four major OOP principles:
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+
+# Inheritance
+Types of inheritance in Java:
+- Single inheritance
+- Multilevel inheritance
+- Hierarchical inheritance
+
+# Polymorphism
+1. Compile-time polymorphism – Method overloading
+2. Runtime polymorphism – Method overriding
+   
+# ClassLoader and Class Loading Process
+ClassLoader loads Java classes into JVM memory.
+
+Important ClassLoaders:
+1. Bootstrap ClassLoader.
+2. Platform ClassLoader.
+3. Application ClassLoader.
+Class loading generally follows these phases:
+1. Loading.
+2. Linking:
+   - Verification.
+   - Preparation.
+   - Resolution.
+3. Initialization.
+
+# 26. CompletableFuture
+Important methods:
+Method	Purpose
+supplyAsync()	Executes task and returns result
+runAsync()	Executes task without result
+thenApply()	Transforms result
+thenAccept()	Consumes result
+thenCompose()	Chains dependent asynchronous tasks
+thenCombine()	Combines two independent results
+exceptionally()	Handles failures
+handle()	Handles success or failure
+allOf()	Waits for multiple futures
+anyOf()	Completes when any future completes
