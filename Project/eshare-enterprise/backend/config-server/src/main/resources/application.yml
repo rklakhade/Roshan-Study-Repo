@@ -9,9 +9,9 @@ spring:
     config:
       server:
         git:
-          uri: "file:///F:/Roshan%20Git/Roshan-Study-Repo/Project/eshare-enterprise/config-repo"
+          uri: https://github.com/rklakhade/Roshan-Study-Repo.git
           default-label: main
-          clone-on-start: true
+          search-paths: Project/eshare-enterprise/config-repo 
 
 eureka:
   client:
