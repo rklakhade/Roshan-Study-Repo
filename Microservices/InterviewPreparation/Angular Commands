@@ -1,0 +1,8 @@
+
+Install Angular CLI
+npm install -g @angular/cli
+ng version
+
+
+Create an Angular Application
+ng new my-angular-app

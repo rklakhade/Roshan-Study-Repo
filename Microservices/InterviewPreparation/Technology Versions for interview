@@ -1,0 +1,39 @@
+=========Experience=========
+Total Experience / Relevant Experience - 9 years 11 months
+Spring Boot / Hibernate / JPA / SQL Queries - 8 years
+Angular / React - 5 years
+Microservices - 7 years
+Kafka - 5 years
+Docker - 5 years
+
+
+=========Versions=========
+Java Version - 21
+Angular Version - 21.2.12 (22 is the latest)
+React Version - (15 to 19) 19 is the latest
+Spring Framework - 7.0.x
+Spring Boot -4.1.x
+Hibernate - 7.4.17 Final
+Spring data JPA - 4.1.x
+Oracle - 19c
+kafka - 4.1.0
+Docker 26.x
+
+
+
+
+=========Versions By AI=========
+2. Prepare this technology-version reference
+These are examples of versions you should identify from your actual projects, not claims that you used all of them.
+Technology	        Versions to check
+Java	            8, 11, 17, 21
+Spring Boot	        2.3, 2.5, 2.7, 3.x
+Spring Framework	5.x, 6.x
+Hibernate	        5.x, 6.x
+JPA	                JPA 2.1, 2.2, Jakarta Persistence 3.x
+Angular	            8, 10, 12, 14, 16, 17+
+React	            17, 18, 19
+Kafka	            2.x, 3.x, 4.x
+Docker	            20.x, 24.x, 26.x, 29.x
+MySQL	            5.7, 8.x
+Oracle	            11g, 12c, 19c

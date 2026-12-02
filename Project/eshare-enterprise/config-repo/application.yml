@@ -1,0 +1,10 @@
+
+eshare:
+  application-name: eShare Admin
+  environment: local
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

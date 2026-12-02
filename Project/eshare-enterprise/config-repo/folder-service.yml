@@ -1,0 +1,12 @@
+
+server:
+  port: 8081
+
+spring:
+  application:
+    name: folder-service
+
+eshare:
+  folder:
+    max-members: 50
+    allow-folder-creation: true
