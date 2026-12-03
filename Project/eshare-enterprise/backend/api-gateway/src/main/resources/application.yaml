@@ -1,0 +1,30 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+  config:
+    import: "configserver:http://localhost:8888"
+
+  cloud:
+    gateway:
+      routes:
+        - id: folder-service
+          uri: lb://FOLDER-SERVICE
+          predicates:
+            - Path=/api/folders/**
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway
+    gateway:
+      enabled: true

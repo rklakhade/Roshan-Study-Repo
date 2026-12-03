@@ -1,0 +1,9 @@
+
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: folder-service
+          uri: lb://FOLDER-SERVICE
+          predicates:
+            - Path=/api/folders/**
