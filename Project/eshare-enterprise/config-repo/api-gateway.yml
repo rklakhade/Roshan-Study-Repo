@@ -1,4 +1,3 @@
-
 spring:
   cloud:
     gateway:
@@ -9,3 +8,8 @@ spring:
               uri: lb://FOLDER-SERVICE
               predicates:
                 - Path=/api/folders/**
+
+            - id: user-service
+              uri: lb://USER-SERVICE
+              predicates:
+                - Path=/api/users/**
